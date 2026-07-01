@@ -20,6 +20,8 @@ if user_login != login:
                 print('Você abriu a porta 2 e encontrou muito dinheiro, legal!')
             if doors == 3:
                 print('Você abriu a porta 3 e realizou seu sonho, você é um sortudo!')
+            if doors == 4:
+                print('Você abriu a porta 4 e explodiu!')
         
         elif command == 'quiz':
             point = 0
